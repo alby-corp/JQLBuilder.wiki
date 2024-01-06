@@ -1,5 +1,3 @@
-## Getting Started
-
 The library follows a fluent API design, allowing you to chain methods to construct complex queries.
 
 The library employs a chain of objects to execute operations consistently. This chain is composed of specific extension methods on particular types. 
