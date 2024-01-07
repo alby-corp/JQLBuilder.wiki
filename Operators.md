@@ -1,4 +1,4 @@
-According to the documentation, any field can be filtered by a specific operator. In this section, all operators are explained to help you understand which operator works with each field. For further details, please refer to the documentation.
+It is possible to filter fields using specific operators. In this section, detailed explanations are provided for all operators. However, it is important to note that not all operators can be used for every field. For further details on which operators are supported for a specific field, please refer to the [documentation](https://support.atlassian.com/jira-work-management/docs/jql-fields/).
 
 | Descriptions | Operator | C# Type |
 |-----------|-----------|-----------|
