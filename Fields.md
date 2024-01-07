@@ -17,9 +17,9 @@ The types that can also be customized fields are the following:
 * Checkbox 
 * Radio
 
-## Usage:
+## Usage by Name
 
-The following examples illustrates its usage:
+The following examples illustrates its usage using the field name:
 
 ```cs
 JqlBuilder.Query
@@ -45,6 +45,7 @@ The previous code generate the following JQL query:
 contributors = 2
 ```
 
+## Usage by Id
 Custom fields also accept an integer representing the field ID. The following example demonstrates this usage:
 
 ```cs
