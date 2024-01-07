@@ -1,6 +1,6 @@
 The library supports all JQL keywords; however, in this case, the distinctions lie in how the operators are implemented. 
 
-# And and Or
+# AND and OR
 Regarding the use of the **AND** and **OR** keywords, we have two possible implementations aimed at managing the priority of operations by adding or omitting round brackets. It is worth noting that round brackets are added only when necessary. 
 
 These operators can be explained in two different manners:
@@ -52,7 +52,7 @@ The previous code generate the following JQL query:
 project = "MyProject" AND component = "MyComponent" OR (project = "AnotherProject" AND component = "AnotherComponent")
 ```
 
-# Not
+# NOT
 The **Not** JQL keyword is obtained by the ```!``` operator and their usage appears as follows:
 
 ```cs
@@ -66,7 +66,7 @@ The previous code generate the following JQL query:
 NOT(project = "MyProject")
 ```
 
-# ```EMPTY``` and ```NULL```
+# EMPTY and NULL
 
 The library supports the ```EMPTY``` and ```NULL``` keywords only within the ```Is``` and ```IsNot``` extension methods. It does not support these keywords with the == and != operators. Their usage appears as follows:
 
@@ -82,6 +82,6 @@ The previous code generate the following JQL query:
 project is EMPTY
 ```
 
-# Order By
+# ORDER BY
 This keyword is explained in detail on the [ordering](https://github.com/alby-corp/JQLBuilder/wiki/Ordering) page.
 
