@@ -14,11 +14,25 @@ These operators are intended to be used inside the ```Where``` extension method 
 ```cs
 JQLBuilder.Query
   .Where(field => field.Project == "MyProject" & field.Component == "MyComponent")
+  .ToString();
+```
+
+The previous code generate the following JQL query:
+
+```jql
+project = "MyProject" AND component = "MyComponent"
 ```
 
 ```cs
 JQLBuilder.Query
   .Where(field => field.Project == "MyProject" | field.Project == "AnotherProject")
+  .ToString();
+```
+
+The previous code generate the following JQL query:
+
+```jql
+project = "MyProject" OR project = "AnotherProject"
 ```
 
 ## ```And``` and ```Or``` extension methods
@@ -29,7 +43,15 @@ These operators are designed to establish priority by adding round brackets when
 JQLBuilder.Query
   .Where(field => field.Project == "MyProject" & field.Component == "MyComponent")
   .Or(field => field.Project == "AnotherProject" & field.Component == "AnotherComponent")
+  .ToString();
 ```
+
+The previous code generate the following JQL query:
+
+```jql
+project = "MyProject" AND component = "MyComponent" OR (project = "AnotherProject" AND component = "AnotherComponent")
+```
+
 
 # Not Keyword
 
