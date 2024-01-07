@@ -1,6 +1,6 @@
 According to the documentation, any field can be filtered by a specific operator. In this section, all operators are explained to help you understand which operator works with each field. For further details, please refer to the documentation.
 
-| Name | Operator | C# Type |
+| Descriptions | Operator | C# Type |
 |-----------|-----------|-----------|
 | Equals  | = | operator |
 | Not Equals  | != | operator |
