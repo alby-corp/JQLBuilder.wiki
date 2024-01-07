@@ -32,6 +32,8 @@ The previous code generate the following JQL query:
 "Start date" is EMPTY
 ```
 
+Another example involving the number type is as follows:
+
 ```cs
 JqlBuilder.Query
   .Where(f => f.Number["contributors"] == 2)
@@ -41,4 +43,17 @@ The previous code generate the following JQL query:
 
 ```jql
 contributors = 2
+```
+
+Custom fields also accept an integer representing the field ID. The following example demonstrates this usage:
+
+```cs
+JqlBuilder.Query
+  .Where(f => f.Number[12345] == 2)
+  .ToString();
+```
+The previous code generate the following JQL query:
+
+```jql
+cf[12345] = 2
 ```
