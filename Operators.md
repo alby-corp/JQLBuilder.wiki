@@ -1,0 +1,1 @@
+According with documentation any field can be filter by specific operatorin, in this section are explain all operators 
