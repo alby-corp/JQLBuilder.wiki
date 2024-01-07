@@ -114,3 +114,19 @@ The previous code generate the following JQL query:
 ```jql
 project = "MyProject" ORDER BY due, created, priority desc
 ```
+
+# ```EMPTY``` and ```NULL```
+
+The library supports the ```EMPTY``` and ```NULL``` keywords only within the ```Is``` and ```IsNot``` extension methods. It does not support these keywords with the == and != operators. Their usage appears as follows:
+
+```cs
+JQLBuilder.Query
+  .Where(field => field.Project.Is(k => k.Empty))
+  .ToString();
+```
+
+The previous code generate the following JQL query:
+
+```jql
+project is EMPTY
+```
