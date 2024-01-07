@@ -17,17 +17,28 @@ The types that can also be customized fields are the following:
 * Checkbox 
 * Radio
 
-## Custom field usage:
+## Usage:
 
 Custom fields can be defined using square brackets with a specific type. The following example illustrates its usage:
 
 ```cs
 JqlBuilder.Query
-  .Where(f => f.Text["Start date"].Is(v => v.Empty))
+  .Where(f => f.DateOnly["Start date"].Is(v => v.Empty))
   .ToString();
 ```
 The previous code generate the following JQL query:
 
 ```jql
 "Start date" is EMPTY
+```
+
+```cs
+JqlBuilder.Query
+  .Where(f => f.Number["contributors"] == 2)
+  .ToString();
+```
+The previous code generate the following JQL query:
+
+```jql
+contributors = 2
 ```
