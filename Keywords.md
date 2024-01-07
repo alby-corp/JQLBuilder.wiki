@@ -52,7 +52,47 @@ The previous code generate the following JQL query:
 project = "MyProject" AND component = "MyComponent" OR (project = "AnotherProject" AND component = "AnotherComponent")
 ```
 
-
 # Not Keyword
+The **Not** JQL keyword is obtained by the ```!``` operator and their usage appears as follows:
+
+```cs
+JqlBuilder.Query
+    .Where(f => !(f.Project == "MyProject"))
+    .ToString();
+```
+The previous code generate the following JQL query:
+
+```jql
+NOT(project = "MyProject")
+```
 
 # Order By Keyword
+
+The **Order By** keyword is achieved using the ```OrderBy``` extension method for ascending ordering or the ```OrderByDescending``` extension method for descending ordering. These methods can be used directly from ```JQLBuilder.Query``` or, consequently, from the ```Where```, ```And```, and ```Or``` extension methods. Their usage directly from ```JQLBuidler.Query``` appears as follows:
+
+```cs
+JQLBuilder.Query
+  .OrderBy(field => field.Project)
+  .ToString();
+```
+
+The previous code generate the following JQL query:
+
+```jql
+ORDER BY project
+```
+
+Or chained from the ```Where``` extension method.
+
+```cs
+JQLBuilder.Query
+  .Where(field => field.Project == "MyProject")
+  .OrderBy(field => field.Due)
+  .ToString();
+```
+
+The previous code generate the following JQL query:
+
+```jql
+project = "MyProject" ORDER BY due
+```
