@@ -1,6 +1,6 @@
 The library supports all JQL keywords; however, in this case, the distinctions lie in how the operators are implemented. 
 
-# And and Or Keywords
+# And and Or
 Regarding the use of the **AND** and **OR** keywords, we have two possible implementations aimed at managing the priority of operations by adding or omitting round brackets. It is worth noting that round brackets are added only when necessary. 
 
 These operators can be explained in two different manners:
@@ -52,7 +52,7 @@ The previous code generate the following JQL query:
 project = "MyProject" AND component = "MyComponent" OR (project = "AnotherProject" AND component = "AnotherComponent")
 ```
 
-# Not Keyword
+# Not
 The **Not** JQL keyword is obtained by the ```!``` operator and their usage appears as follows:
 
 ```cs
@@ -66,7 +66,7 @@ The previous code generate the following JQL query:
 NOT(project = "MyProject")
 ```
 
-# Order By Keyword
+# Order By
 
 The **Order By** keyword is achieved using the ```OrderBy``` extension method for ascending ordering or the ```OrderByDescending``` extension method for descending ordering. These methods can be used directly from ```JQLBuilder.Query``` or, consequently, from the ```Where```, ```And```, and ```Or``` extension methods. Their usage directly from ```JQLBuidler.Query``` appears as follows:
 
