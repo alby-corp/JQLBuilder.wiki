@@ -1,6 +1,7 @@
-The library categorizes fields based on their Jira types and effectively manages custom fields. Among the available Jira types, some can also be customized. It's important to note that not all field types align with the documentation. Custom fields can be defined using square brackets with a specific type. Fields that cannot be customized do not allow the square bracket syntax. 
+The library categorizes fields based on their Jira types and effectively manages custom fields. Among the available Jira types, some can also be customized. It's important to note that not all field types align with the documentation. 
 
 # Custom Fields:
+Custom fields can be defined using square brackets with a specific type. Fields that cannot be customized do not allow the square bracket syntax. 
 The types that can also be customized fields are the following:
 
 > **_NOTE:_** In disagreement with the documentation, the library divides the Date type into DateOnly and DateTime types.
