@@ -1,4 +1,4 @@
-The library supports all JQL keywords; however, in this case, the distinctions lie in how the operators are implemented. 
+The library supports all JQL keywords; according to the [documentation](https://support.atlassian.com/jira-work-management/docs/jql-keywords/), however, the keywords EMPTY and NULL are supported only with the operators IS and IS NOT.
 
 # AND and OR
 Regarding the use of the **AND** and **OR** keywords, we have two possible implementations aimed at managing the priority of operations by adding or omitting round brackets. It is worth noting that round brackets are added only when necessary. 
