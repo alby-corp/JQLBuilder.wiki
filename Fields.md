@@ -1,0 +1,33 @@
+The library categorizes fields based on their Jira types and effectively manages custom fields. Among the available Jira types, some can also be customized. It's important to note that not all field types align with the documentation.
+
+
+# Custom Fields:
+The types that can also be customized fields are the following:
+
+> **_NOTE:_** In disagreement with the documentation, the library divides the Date type into DateOnly and DateTime types.
+
+* Text
+* Date:
+  * DateOnly
+  * DateTime
+* Number
+* URL
+* Picker
+* Select
+* Checkbox 
+* Radio
+
+## Custom field usage:
+
+Custom fields can be defined using square brackets with a specific type. The following example illustrates its usage:
+
+```cs
+JqlBuilder.Query
+  .Where(f => f.Text["Start date"].Is(v => v.Empty))
+  .ToString();
+```
+The previous code generate the following JQL query:
+
+```jql
+"Start date" is EMPTY
+```
