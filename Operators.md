@@ -2,7 +2,7 @@ According to the documentation, any field can be filtered by a specific operator
 
 | Descriptions | Operator | C# Type |
 |-----------|-----------|-----------|
-| Equals  | = | operator |
+| Equals  | == | operator |
 | Not Equals  | != | operator |
 | Greater Than  | > | operator |
 | Greater Than Equals  | >= | operator |
