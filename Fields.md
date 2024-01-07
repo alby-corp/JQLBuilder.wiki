@@ -19,7 +19,7 @@ The types that can also be customized fields are the following:
 
 ## Usage:
 
-Custom fields can be defined using square brackets with a specific type. The following example illustrates its usage:
+Custom fields can be defined using square brackets with a specific type. Fields that cannot be customized do not allow the square bracket syntax. The following example illustrates its usage:
 
 ```cs
 JqlBuilder.Query
