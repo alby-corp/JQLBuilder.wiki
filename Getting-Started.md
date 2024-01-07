@@ -25,10 +25,4 @@ The ordering methods can also be sequentially linked with ```ThenBy``` for ascen
 
 In summary, the filter state is initiated by the ```Where``` extension method, while the ordering state is initiated by the ```OrderBy``` or ```OrderByDescending``` extension methods.
 
-```csharp
-JqlBuilder.Query
-    .Where(f => f.Project == "example")
-    .And(f => f.Assignee == "john.doe")
-    .OrderBy(f => f.Project)
-    .ThenByDescending(f => f.Priority)
-    .ToString();
+> **_NOTE:_** the And and Or extension methods are employed to prioritize the JQL query by adding round brackets when necessary. However, it is not mandatory to use them for simple AND or OR operations. Instead, you can utilize the operators inside the function accepted by the Where, Or, and And extension methods.
