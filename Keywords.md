@@ -66,9 +66,6 @@ The previous code generate the following JQL query:
 NOT(project = "MyProject")
 ```
 
-# Order By
-This keyword is explained in detail on the [ordering](https://github.com/alby-corp/JQLBuilder/wiki/Ordering) page.
-
 # ```EMPTY``` and ```NULL```
 
 The library supports the ```EMPTY``` and ```NULL``` keywords only within the ```Is``` and ```IsNot``` extension methods. It does not support these keywords with the == and != operators. Their usage appears as follows:
@@ -84,3 +81,7 @@ The previous code generate the following JQL query:
 ```jql
 project is EMPTY
 ```
+
+# Order By
+This keyword is explained in detail on the [ordering](https://github.com/alby-corp/JQLBuilder/wiki/Ordering) page.
+
