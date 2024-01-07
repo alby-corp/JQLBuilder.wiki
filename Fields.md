@@ -8,8 +8,8 @@ The types that can also be customized fields are the following:
 
 * Text
 * Date:
-  * DateOnly
-  * DateTime
+  * DateOnly: is rendered as follows: "yyyy-MM-dd"
+  * DateTime: is rendered as follows: "yyyy-MM-dd HH:mm"
 * Number
 * URL
 * Picker
