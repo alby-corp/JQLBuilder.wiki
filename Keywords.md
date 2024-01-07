@@ -96,3 +96,21 @@ The previous code generate the following JQL query:
 ```jql
 project = "MyProject" ORDER BY due
 ```
+
+## Multiple Ordering
+If you need multiple ordering, you have to chain the ```ThenBy``` or ```ThenByDescending``` extension methods to the ```OrderBy``` or ```OrderByDescending``` extension methods. Their usage appears as follows:
+
+```cs
+JQLBuilder.Query
+  .Where(field => field.Project == "MyProject")
+  .OrderBy(field => field.Due)
+  .ThenBy(field => Field.Created)
+  .ThenByDescending(field => Field.Priority)
+  .ToString();
+```
+
+The previous code generate the following JQL query:
+
+```jql
+project = "MyProject" ORDER BY due, created, priority desc
+```
