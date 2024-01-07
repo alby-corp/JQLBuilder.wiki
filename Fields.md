@@ -58,3 +58,15 @@ The previous code generate the following JQL query:
 ```jql
 cf[12345] = 2
 ```
+
+# Standard Fields
+The others fields are derived from various types, including custom field types. This section illustrates their composition.
+
+## Version
+
+The version type is used by two fields **affectedVersion** and **fixVersion**
+
+# Functions
+Any type can have a functions to use with particular operators, to understand witch operator works with witch field refer to [documentation](https://support.atlassian.com/jira-work-management/docs/jql-fields).
+
+The library implements function 
