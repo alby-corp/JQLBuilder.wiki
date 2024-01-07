@@ -7,7 +7,7 @@ The types that can also be customized fields are the following:
 > **_NOTE:_** In disagreement with the documentation, the library divides the Date type into DateOnly and DateTime types.
 
 * Text
-* Date:
+* Date
   * DateOnly: is rendered as follows: "yyyy-MM-dd"
   * DateTime: is rendered as follows: "yyyy-MM-dd HH:mm"
 * Number
