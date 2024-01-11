@@ -90,4 +90,22 @@ In this instance, JqlBuilder is utilized to construct a JQL query, filtering bas
 # Functions
 Any type can have a functions to use with particular operators, to understand witch operator works with witch field refer to [documentation](https://support.atlassian.com/jira-work-management/docs/jql-fields).
 
-The library implements functions based on type. If a type supports functions, these are present under a property named ‘Function’. Inside this ‘Function’ property, all the functions supported by that type are listed.
+The library implements function by type, if a type support functions under type property are present a property named Function where inside it are presente all function supported by type.
+
+Functions can be used by instance or static invocation call. Following are one example 
+
+## Instance invocation
+
+```cs
+var actual = JqlBuilder.Query
+  .Where(f => f.Project.NotIn(f.Project.Functions.WhereUserHasRole(Role)))
+  .ToString();
+```
+
+## Static incocation
+
+```cs
+var actual = JqlBuilder.Query
+  .Where(f => f.Project.NotIn(Functions.Project.WhereUserHasRole(Role)))
+  .ToString();
+```
