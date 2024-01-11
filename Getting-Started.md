@@ -26,3 +26,22 @@ The ordering methods can also be sequentially linked with ```ThenBy``` for ascen
 In summary, the filter state is initiated by the ```Where``` extension method, while the ordering state is initiated by the ```OrderBy``` or ```OrderByDescending``` extension methods.
 
 > **_NOTE:_** the And and Or extension methods are employed to prioritize the JQL query by adding round brackets when necessary. However, it is not mandatory to use them for simple AND or OR operations. Instead, you can utilize the operators inside the function accepted by the Where, Or, and And extension methods.
+
+## Static Usage
+JqlBuilder can be easily used with static invocation. To do this, use the JqlBuilder static class to access the IJqlQuery object.
+
+```cs
+var query = JqlBuilder.Query
+```
+
+## Add to DI system
+JqlBuilder can be easily integrated with the .NET dependency injection system. To do this, add the following code to your IoC:
+
+```cs
+        var services = new ServiceCollection();
+  
+        services.AddSingleton(_ => JqlBuilder.Query);
+        
+        var provider = services.BuildServiceProvider();
+        var query = provider.GetRequiredService<IJqlQuery>();
+```
