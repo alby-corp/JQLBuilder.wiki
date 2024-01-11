@@ -63,14 +63,14 @@ cf[12345] = 2
 
 Standard fields within Jira are categorized by type, and the JqlQuery encapsulates all supported types. For types containing multiple fields, a dedicated property is available for each field. For instance, when dealing with two fields of the Version type, namely AffectedVersion and FixVersion, the usage is illustrated below:
 
-```
-        var actual = JqlBuilder.Query
-            .Where(f => f.Version.Fix > VersionName)
-            .ToString();
+```cs
+var actual = JqlBuilder.Query
+  .Where(f => f.Version.Fix > VersionName)
+  .ToString();
 
-        var actual = JqlBuilder.Query
-            .Where(f => f.Version.Affected > VersionName)
-            .ToString();
+var actual = JqlBuilder.Query
+  .Where(f => f.Version.Affected > VersionName)
+  .ToString();
 ```
 
 In these examples, JqlBuilder is employed to formulate JQL queries for Jira, with a specific focus on filtering by the FixVersion and AffectedVersion fields of the Version type.
@@ -79,7 +79,7 @@ In these examples, JqlBuilder is employed to formulate JQL queries for Jira, wit
 
 If a particular type encompasses only one field, direct access to that field is available from the type itself. An illustrative example is the Project field, where the usage is as follows:
 
-```
+```cs
 var actual = JqlBuilder.Query
     .Where(f => f.Project == ProjectName)
     .ToString();
