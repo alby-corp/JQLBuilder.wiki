@@ -88,11 +88,11 @@ var actual = JqlBuilder.Query
 In this instance, JqlBuilder is utilized to construct a JQL query, filtering based on the Project field. The field is directly accessed from the type without the need for a specific property.
 
 # Functions
-Any type can have a functions to use with particular operators, to understand witch operator works with witch field refer to [documentation](https://support.atlassian.com/jira-work-management/docs/jql-functions/).
+Each type can have functions that are compatible with specific operators. To find out which operator works with which field, refer to the [documentation](https://support.atlassian.com/jira-work-management/docs/jql-functions/).
 
-The library implements function by type, if a type support functions under type property are present a property named Function where inside it are presente all function supported by type.
+The library implements functions by type. If a type supports functions, it has a property named Function that contains all the functions supported by that type.
 
-Functions can be used by instance or static invocation call. Following are one example 
+Functions can be invoked either by instance or by static call. Here is an example:
 
 ## Instance invocation
 
