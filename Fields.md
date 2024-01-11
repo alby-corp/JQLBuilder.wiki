@@ -60,11 +60,32 @@ cf[12345] = 2
 ```
 
 # Standard Fields
-The others fields are derived from various types, including custom field types. This section illustrates their composition.
 
-## Version
+Standard fields within Jira are categorized by type, and the JqlQuery encapsulates all supported types. For types containing multiple fields, a dedicated property is available for each field. For instance, when dealing with two fields of the Version type, namely AffectedVersion and FixVersion, the usage is illustrated below:
 
-The version type is used by two fields **affectedVersion** and **fixVersion**
+```
+        var actual = JqlBuilder.Query
+            .Where(f => f.Version.Fix > VersionName)
+            .ToString();
+
+        var actual = JqlBuilder.Query
+            .Where(f => f.Version.Affected > VersionName)
+            .ToString();
+```
+
+In these examples, JqlBuilder is employed to formulate JQL queries for Jira, with a specific focus on filtering by the FixVersion and AffectedVersion fields of the Version type.
+
+## Single Field Types
+
+If a particular type encompasses only one field, direct access to that field is available from the type itself. An illustrative example is the Project field, where the usage is as follows:
+
+```
+var actual = JqlBuilder.Query
+    .Where(f => f.Project == ProjectName)
+    .ToString();
+```
+
+In this instance, JqlBuilder is utilized to construct a JQL query, filtering based on the Project field. The field is directly accessed from the type without the need for a specific property.
 
 # Functions
 Any type can have a functions to use with particular operators, to understand witch operator works with witch field refer to [documentation](https://support.atlassian.com/jira-work-management/docs/jql-fields).
