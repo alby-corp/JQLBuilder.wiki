@@ -2,13 +2,13 @@ It is possible to filter fields using specific operators. In this section, detai
 
 | Descriptions | Operator | C# Type |
 |-----------|-----------|-----------|
-| Equals  | == | operator |
-| Not Equals  | != | operator |
-| Greater Than  | > | operator |
-| Greater Than Equals  | >= | operator |
-| Less Than  | < | operator |
-| Less Than Equals  | <= | operator |
-| Not | ! | operator |
+| Equals  | == | binary operator |
+| Not Equals  | != | binary operator |
+| Greater Than  | > | binary operator |
+| Greater Than Equals  | >= | binary operator |
+| Less Than  | < | binary operator |
+| Less Than Equals  | <= | binary operator |
+| Not | ! | unary operator |
 | In  | .In(...)  | extension method |
 | Not In  | .NotIn(...) | extension method |
 | Contains  | .Contains(...)  | extension method |
