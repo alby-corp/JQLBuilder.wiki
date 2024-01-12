@@ -30,7 +30,26 @@
    [NULL and NOT EMPTY Conditions](Examples#NULL-and-NOT-EMPTY-Conditions)	
 
 #  Jira Query Language (JQL)	
-## [Getting Started](Getting-Started)	
+## [Fields](Fields)	
+
+   ### [Custom Fields](Fields#Custom-Fields)
+
+   [Usage by Name](Fields#Usage-By-Name)
+
+   [Usage By Id](Fields#Usage-By-Id)
+
+   ### [Standard Fields](Fields#Standard-Fields)
+
+   [Single Field Type](Fields#Single-Field-Type)
+
+   ### [Functions](Fields#Functions)	
+
+   [Instance Invocation](Fields#Instance-Invocation)
+
+   [Static Invocation](Fields#Static-Invocation)
+
+## [Operators](Operators)
+## [Keywords](Keywords)
 
 # Other
 
