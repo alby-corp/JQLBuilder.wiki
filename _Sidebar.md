@@ -44,7 +44,7 @@
 
    [Single Field Type](Fields#single-field-types)
 
-   ### [Functions](Fields#Functions)	
+   ### [Functions](Fields#functions)	
 
    [Instance Invocation](Fields#Instance-Invocation)
 
