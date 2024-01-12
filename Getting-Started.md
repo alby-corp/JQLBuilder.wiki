@@ -82,6 +82,6 @@ var provider = services.BuildServiceProvider();
 var query = provider.GetRequiredService<IJqlQuery>();
 
 query
-  .Where(f => f.Project == "Project1")
+  .Where(f => f.Project == "Project")
   .ToString();
 ```
