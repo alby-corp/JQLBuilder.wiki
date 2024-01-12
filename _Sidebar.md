@@ -1,7 +1,10 @@
-# Getting Started
+# Overview
 ## [Getting Started](Getting-Started)	 
- [Initial State](Getting-Started#Initial-State)	
- [Features](Features)	
+   [Initial State](Getting-Started#Initial-State)
+   [Filtering State](Getting-Started#Filtering-State)
+   [Ordering State](Getting-Started#Ordering-State)	
+   [Rendering State](Getting-Started#Rednering-State)	
+   [DI Integration](Getting-Started#Add-to-DI-System)	
 
 # Test Design	
  [Interfaces](Interfaces
