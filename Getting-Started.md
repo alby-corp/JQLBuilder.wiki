@@ -82,10 +82,6 @@ var provider = services.BuildServiceProvider();
 var query = provider.GetRequiredService<IJqlQuery>();
 
 query
-  .Where(f => f.Project == "Project1" & f.Component == "Component1")
-  .Or(f => f.Project == "Project2" & f.Component == "Component2")
-  .Or(f => f.Project == "Project3" & f.Component == "Component3")
-  .OrderBy(f => f.Project)
-  .ThenByDescending(f => f.Component)
+  .Where(f => f.Project == "Project1")
   .ToString();
 ```
