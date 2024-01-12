@@ -54,13 +54,13 @@
 
 ## [Keywords](Keywords)
 
-### [AND and OR](Keywords|AND-and-OR)
+### [AND and OR](Keywords-AND-and-OR)
 
    [& and | Opertors](Keywords#-and--operators)
 
    [AND and OR extension methods](Keywords#And-and-Or-extension-methods)
 
-### [NOT](Keywords#Not)
+### [NOT](Keywords#not)
 
 ### [EMPTY and NULL](Keywords#EMPTY-and-NULL)
 
