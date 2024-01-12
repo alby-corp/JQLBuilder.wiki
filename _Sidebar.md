@@ -34,40 +34,40 @@
 #  Jira Query Language (JQL)	
 ## [Fields](Fields)	
 
-   ### [Custom Fields](Fields#custom-fields)
+   ### [**Custom Fields**](Fields#custom-fields)
 
-   [Usage by Name](Fields#Usage-By-Name)
+   [Usage by Name](Fields#usage-by-name)
 
-   [Usage By Id](Fields#Usage-By-Id)
+   [Usage By Id](Fields#usage-by-id)
 
-   ### [Standard Fields](Fields#standard-fields)
+   ### [**Standard Fields**](Fields#standard-fields)
 
    [Single Field Type](Fields#single-field-types)
 
-   ### [Functions](Fields#functions)	
+   ### [**Functions**](Fields#functions)	
 
-   [Instance Invocation](Fields#Instance-Invocation)
+   [Instance Invocation](Fields#instance-invocation)
 
-   [Static Invocation](Fields#Static-Invocation)
+   [Static Invocation](Fields#static-invocation)
 
 ## [Operators](Operators)
 
 ## [Keywords](Keywords)
 
-### [AND and OR](Keywords-AND-and-OR)
+### [**AND and OR**](Keywords#and-and-or)
 
-   [& and | Opertors](Keywords#-and--operators)
+   [& and | Operators](Keywords#-and--operators)
 
-   [AND and OR extension methods](Keywords#And-and-Or-extension-methods)
+   [AND and OR extension methods](Keywords#and-and-or-extension-methods)
 
-### [NOT](Keywords#not)
+### [**NOT**](Keywords#not)
 
-### [EMPTY and NULL](Keywords#EMPTY-and-NULL)
+### [**EMPTY and NULL**](Keywords#empty-and-null)
 
-### [ORDER BY](Keywords#ORDER-BY)
+### [**ORDER BY**](Keywords#order-by)
 
    [Multiple Ordering](Keywords#multiple-ordering)
 
 # Other
 
-   [DI Integration](Getting-Started#Add-to-DI-System)	
+   [DI Integration](Getting-Started#Add-to-DI-System)
