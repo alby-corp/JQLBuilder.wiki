@@ -8,6 +8,8 @@
 
    [Rendering State](Getting-Started#Rednering-State)	
 
+   [Examples](Examples)	
+
    [DI Integration](Getting-Started#Add-to-DI-System)	
 
 # Test Design	
