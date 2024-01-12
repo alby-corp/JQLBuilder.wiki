@@ -14,14 +14,15 @@ In the initial state, you can add a filter step and an ordering state, or simply
 | Initial  | JqlQuery  | IJqlQuery  |
 | Filtering  | JqlFilter  |   |
 | Ordering  | JqlOrder  |   |
+| Rendering | string | |
 
-## Initial Step
+## Initial State
 
 The initial state is established through the static entry point ```JQLBuilder.Query```, resulting in an ```IJqlQuery``` object. Following this, you can apply a filter using the ```Where``` extension methods or initiate an ordering step using the ```OrderBy``` extension method for ascending order or the ```OrderByDescending``` extension method for descending order.
 
 The ```Where``` operation returns a ```JqlFilter``` object, while ```OrderBy``` and ```OrderByDescending``` return a ```JqlOrder``` object.
 
-## Filtering Step
+## Filtering State
 
 Within the ```Where``` extension method, you can construct your JQL query using extension methods and operators. In scenarios involving complex queries where managing query priorities requires the use of brackets, you can employ the ```And``` and ```Or``` extension methods by chaining them after the ```Where```. The ```And``` and ```Or``` methods can be chained multiple times.
 
@@ -29,7 +30,12 @@ The ```Where```, ```And``` and ```Or``` extension methods can be succeeded by ``
 
 In summary, the filter state is initiated by the ```Where``` extension method, continued by ```And``` or ```Or```, and concluded with either ```OrderBy``` or ```OrderByDescending```.
 
-## Ordering Step
+## Ordering State
+
+The ordering state can be initialized using the ```OrderBy``` or ```OrderByDescending``` extension methods directly from the ```JqlBuilder.Query``` object or from one of the filter methods such as ```Where```, ```And```, and ```Or```. It can then be further refined or continued by applying the ```ThenBy``` or ```ThenByDescending``` extension methods.
+
+## Rendering State
+To render a JQL query, call the ToString method on any of the previous methods.
 
 ## Static Usage
 JqlBuilder can be easily used with static invocation. To do this, use the JqlBuilder static class to access the IJqlQuery object.
