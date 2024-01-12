@@ -102,7 +102,7 @@ var actual = JqlBuilder.Query
   .ToString();
 ```
 
-## Static incocation
+## Static invocation
 
 ```cs
 var actual = JqlBuilder.Query
