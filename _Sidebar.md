@@ -34,7 +34,7 @@
 #  Jira Query Language (JQL)	
 ## [Fields](Fields)	
 
-   ### [Custom Fields](Fields#Custom-Fields)
+   ### [Custom Fields](Fields#custom-fields)
 
    [Usage by Name](Fields#Usage-By-Name)
 
