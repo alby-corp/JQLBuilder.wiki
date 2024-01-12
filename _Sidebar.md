@@ -27,7 +27,7 @@
 
    [Double NOT Conditions](Examples#Double-NOT-Conditions)	
 
-   [Double NOT Conditions Only](Examples#Double-NOT-Conditions-only)	
+   [Double NOT Conditions Only](Examples#double-not-condition-only)	
 
    [NULL and NOT EMPTY Conditions](Examples#NULL-and-NOT-EMPTY-Conditions)	
 
