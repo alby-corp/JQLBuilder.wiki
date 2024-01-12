@@ -1,6 +1,8 @@
 # Overview
 ## [Getting Started](Getting-Started)	
- 
+### [**Intalling JqlBuilder**](Getting-Started#installing-jqlbuilder)
+### [**Fluent API Design**](Getting-Started#installing-jqlbuilder)
+
    [Initial State](Getting-Started#Initial-State)
 
    [Filtering State](Getting-Started#Filtering-State)
@@ -9,7 +11,8 @@
 
    [Rendering State](Getting-Started#rendering-state)	
 
-   [Usage](Getting-Started#Usage)	
+### [**Usage**](Getting-Started#Usage)	
+### [**DI Integration**](Getting-Started#Add-to-DI-System)
 
 ## [Examples](Examples)	
 
@@ -67,7 +70,3 @@
 ### [**ORDER BY**](Keywords#order-by)
 
    [Multiple Ordering](Keywords#multiple-ordering)
-
-# Other
-
-   [DI Integration](Getting-Started#Add-to-DI-System)
