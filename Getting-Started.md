@@ -49,7 +49,7 @@ query
   .ToString();
 ```
 
-## Add to DI system
+# Add to DI system
 JqlBuilder can be easily integrated with the .NET dependency injection system. To do this, add the following code to your IoC:
 
 ```cs
