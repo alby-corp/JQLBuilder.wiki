@@ -8,6 +8,7 @@ It is possible to filter fields using specific operators. In this section, detai
 | Greater Than Equals  | >= | operator |
 | Less Than  | < | operator |
 | Less Than Equals  | <= | operator |
+| Not | ! | operator |
 | In  | .In(...)  | extension method |
 | Not In  | .NotIn(...) | extension method |
 | Contains  | .Contains(...)  | extension method |
