@@ -27,6 +27,8 @@
 
    [Double NOT Conditions](Examples#Double-NOT-Conditions)	
 
+   [Double NOT Conditions Only](Examples#Double-NOT-Conditions-only)	
+
    [NULL and NOT EMPTY Conditions](Examples#NULL-and-NOT-EMPTY-Conditions)	
 
 #  Jira Query Language (JQL)	
