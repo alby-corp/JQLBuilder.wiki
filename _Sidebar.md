@@ -54,7 +54,7 @@
 
 ### [AND and OR](Keywords|AND-and-OR)
 
-   [& and | Opertors](Keywords#&-and-|-Operators)
+   [& and | Opertors](Keywords#-and--operators)
 
    [AND and OR extension methods](Keywords#And-and-Or-extension-methods)
 
