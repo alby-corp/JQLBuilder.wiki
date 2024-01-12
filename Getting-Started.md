@@ -49,7 +49,7 @@ In summary, the filter state is initiated by the ```Where``` extension method, c
 The ordering state can be initialized using the ```OrderBy``` or ```OrderByDescending``` extension methods directly from the ```JqlBuilder.Query``` object or from one of the filter methods such as ```Where```, ```And```, and ```Or```. It can then be further refined or continued by applying the ```ThenBy``` or ```ThenByDescending``` extension methods.
 
 ## Rendering State
-To render a JQL query, call the ToString method on any of the previous methods.
+To render a JQL query, call the ```.ToString()``` method on any of the previous methods.
 
 # Usage
 The following sample demonstrates a complex usage of the library.
