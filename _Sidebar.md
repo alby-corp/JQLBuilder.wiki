@@ -1,12 +1,10 @@
 # Getting Started
-## [Get](Getting-Started#Introduction)	 
-
- [Examples](Examples)	
-
+## [Getting Started](Getting-Started)	 
+ [Initial State](Getting-Started#Initial State)	
  [Features](Features)	
 
 # Test Design	
- [Interfaces](Interfaces)
+ [Interfaces](Interfaces
 
  [XML specification](XML-specification)	
 
