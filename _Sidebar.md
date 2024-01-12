@@ -17,7 +17,7 @@
 
    [OR Condition With Ordering](Examples#OR-Condition-With-Ordering)	
 
-   [Ordering Without Filter](Examples#Ordering-Without-Filter)	
+   [Ordering Without Filtering](Examples#Ordering-Without-Filtering)	
 
    [Complex Nested Conditions](Examples#Complex-Nested-Conditions)	
 
