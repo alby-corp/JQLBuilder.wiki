@@ -2,21 +2,21 @@ It is possible to filter fields using specific operators. In this section, detai
 
 | Descriptions | Operator | C# Type |
 |-----------|-----------|-----------|
-| Equals  | == | binary operator |
-| Not Equals  | != | binary operator |
-| Greater Than  | > | binary operator |
-| Greater Than Equals  | >= | binary operator |
-| Less Than  | < | binary operator |
-| Less Than Equals  | <= | binary operator |
-| Not | ! | unary operator |
-| In  | .In(...)  | extension method |
-| Not In  | .NotIn(...) | extension method |
-| Contains  | .Contains(...)  | extension method |
-| Does Not Contains | .NotContains(...) | extension method |
-| Is  | .Is(...)  | extension method |
-| Is Not  | .IsNot(...) | extension method |
-| Was  | .Was(...) | extension method |
-| Was In  | .WasIn(...) | extension method |
-| Was Not   | .WasNot(...) | extension method |
-| Was Not In  | .WasNotIn(...) | extension method |
-| Changed  | .Changed(...) | extension method |
+| Equals  | == | Binary Operator |
+| Not Equals  | != | Binary Operator |
+| Greater Than  | > | Binary Operator |
+| Greater Than Equals  | >= | Binary Operator |
+| Less Than  | < | Binary Operator |
+| Less Than Equals  | <= | Binary Operator |
+| Not | ! | Unary Operator |
+| In  | .In(...)  | Extension Method |
+| Not In  | .NotIn(...) | Extension Method |
+| Contains  | .Contains(...)  | Extension Method |
+| Does Not Contains | .NotContains(...) | Extension Method |
+| Is  | .Is(...)  | Extension Method |
+| Is Not  | .IsNot(...) | Extension Method |
+| Was  | .Was(...) | Extension Method |
+| Was In  | .WasIn(...) | Extension Method |
+| Was Not   | .WasNot(...) | Extension Method |
+| Was Not In  | .WasNotIn(...) | Extension Method |
+| Changed  | .Changed(...) | Extension Method |
