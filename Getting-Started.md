@@ -37,11 +37,16 @@ The ordering state can be initialized using the ```OrderBy``` or ```OrderByDesce
 ## Rendering State
 To render a JQL query, call the ToString method on any of the previous methods.
 
-## Static Usage
-JqlBuilder can be easily used with static invocation. To do this, use the JqlBuilder static class to access the IJqlQuery object.
+# Usage
 
 ```cs
-var query = JqlBuilder.Query
+query
+  .Where(f => f.Project == "Project1" & f.Component == "Component1")
+  .Or(f => f.Project == "Project2" & f.Component == "Component2")
+  .Or(f => f.Project == "Project3" & f.Component == "Component3")
+  .OrderBy(f => f.Project)
+  .ThenByDescending(f => f.Component)
+  .ToString();
 ```
 
 ## Add to DI system
