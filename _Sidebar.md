@@ -1,6 +1,6 @@
 # Getting Started
 ## [Getting Started](Getting-Started)	 
- [Initial State](Getting-Started#Initial State)	
+ [Initial State](Getting-Started#Initial-State)	
  [Features](Features)	
 
 # Test Design	
