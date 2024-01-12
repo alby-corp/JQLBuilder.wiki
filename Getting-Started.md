@@ -38,6 +38,7 @@ The ordering state can be initialized using the ```OrderBy``` or ```OrderByDesce
 To render a JQL query, call the ToString method on any of the previous methods.
 
 # Usage
+The following sample demonstrates a complex usage of the library.
 
 ```cs
 query
