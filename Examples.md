@@ -1,6 +1,6 @@
 Below are examples demonstrating the usage of the JqlBuilder library based on the provided test class.
 
-### Example 1: Basic Query Construction
+### Basic Query Construction
 
 ```csharp
 JqlBuilder.Query
@@ -18,7 +18,7 @@ JqlBuilder.Query
     project = "CLOVER" AND project = 12345 AND project in ("CLOVER", 12345) AND (project in projectsLeadByUser("hulk@avengers.world") OR project = "CLOVER") AND project not in projectsWhereUserHasRole("hulk@avengers.world")
 ```
 
-### Example 2: OR Condition with Ordering
+### OR Condition with Ordering
 
 ```csharp
 JqlBuilder.Query
@@ -35,7 +35,7 @@ JqlBuilder.Query
     project = "CLOVER" OR project = "HEARTH" order by project asc, assignee desc
 ```
 
-### Example 3: Ordering Without Filtering
+### Ordering Without Filtering
 
 ```csharp
 JqlBuilder.Query
@@ -51,7 +51,7 @@ JqlBuilder.Query
     order by project asc, assignee desc, assignee asc
 ```
 
-### Example 4: Complex Nested Conditions
+### Complex Nested Conditions
 
 ```csharp
 JqlBuilder.Query
@@ -66,7 +66,7 @@ JqlBuilder.Query
     project = "CLOVER" AND (project = 12345 OR project in ("CLOVER", 12345))
 ```
 
-### Example 5: Nested AND and OR Conditions
+### Nested AND and OR Conditions
 
 ```csharp
 JqlBuilder.Query
@@ -81,7 +81,7 @@ JqlBuilder.Query
     project = "CLOVER" AND (project = 12345 OR project = "HEARTH" AND project = "SPADE")
 ```
 
-### Example 6: NOT Conditions
+### NOT Conditions
 
 ```csharp
 JqlBuilder.Query
@@ -96,7 +96,7 @@ JqlBuilder.Query
     NOT(project = "CLOVER") AND (project = 12345 OR project = "HEARTH" AND project = "SPADE")
 ```
 
-### Example 7: Double NOT Conditions
+### Double NOT Conditions
 
 ```csharp
 JqlBuilder.Query
@@ -111,7 +111,7 @@ JqlBuilder.Query
     NOT NOT(project = "CLOVER") AND (project = 12345 OR project = "HEARTH" AND project = "SPADE")
 ```
 
-### Example 8: Double NOT Condition Only
+### Double NOT Condition Only
 
 ```csharp
 JqlBuilder.Query
@@ -125,7 +125,7 @@ JqlBuilder.Query
     NOT NOT(project = "CLOVER")
 ```
 
-### Example 9: NULL and NOT EMPTY Conditions
+### NULL and NOT EMPTY Conditions
 
 ```csharp
 JqlBuilder.Query
