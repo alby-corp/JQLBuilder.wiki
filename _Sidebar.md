@@ -7,7 +7,7 @@
 
    [Ordering State](Getting-Started#Ordering-State)	
 
-   [Rendering State](Getting-Started#Rednering-State)	
+   [Rendering State](Getting-Started#rendering-state)	
 
    [Usage](Getting-Started#Usage)	
 
