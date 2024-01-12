@@ -1,5 +1,6 @@
 # Overview
-## [Getting Started](Getting-Started)	 
+## [Getting Started](Getting-Started)	
+ 
    [Initial State](Getting-Started#Initial-State)
 
    [Filtering State](Getting-Started#Filtering-State)
@@ -8,27 +9,29 @@
 
    [Rendering State](Getting-Started#Rednering-State)	
 
-   [Examples](Examples)	
+   [Usage](Getting-Started#Usage)	
+
+## [Examples](Examples)	
+
+   [Basic Query Construction](Examples#Basic-Query-Construction)	
+
+   [OR Condition With Ordering](Examples#OR-Condition-With-Ordering)	
+
+   [Ordering Without Filter](Examples#Ordering-Without-Filter)	
+
+   [Complex Nested Conditions](Examples#Complex-Nested-Conditions)	
+
+   [Nested AND and OR Conditions](Examples#Nested-AND-and-OR-Conditions)	
+
+   [NOT Conditions](Examples#NOT-Conditions)	
+
+   [Double NOT Conditions](Examples#Double-NOT-Conditions)	
+
+   [NULL and NOT EMPTY Conditions](Examples#NULL-and-NOT-EMPTY-Conditions)	
+
+#  Jira Query Language (JQL)	
+## [Getting Started](Getting-Started)	
+
+# Other
 
    [DI Integration](Getting-Started#Add-to-DI-System)	
-
-# Test Design	
- [Interfaces](Interfaces
-
- [XML specification](XML-specification)	
-
- [Test_create tool](Test_create-tool)	
-
-# Running a test	
- [Local test](Local-test)	
-
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
-
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
- [Troubleshooting](Troubleshooting)
