@@ -55,7 +55,7 @@ To render a JQL query, call the ToString method on any of the previous methods.
 The following sample demonstrates a complex usage of the library.
 
 ```cs
-query
+JqlBuilder.Query
   .Where(f => f.Project == "Project1" & f.Component == "Component1")
   .Or(f => f.Project == "Project2" & f.Component == "Component2")
   .Or(f => f.Project == "Project3" & f.Component == "Component3")
@@ -74,10 +74,18 @@ project = "Project1" AND component = "Component1" OR (project = "Project2" AND c
 JqlBuilder can be easily integrated with the .NET dependency injection system. To do this, add the following code to your IoC:
 
 ```cs
-        var services = new ServiceCollection();
+var services = new ServiceCollection();
   
-        services.AddSingleton(_ => JqlBuilder.Query);
+services.AddSingleton(_ => JqlBuilder.Query);
         
-        var provider = services.BuildServiceProvider();
-        var query = provider.GetRequiredService<IJqlQuery>();
+var provider = services.BuildServiceProvider();
+var query = provider.GetRequiredService<IJqlQuery>();
+
+query
+  .Where(f => f.Project == "Project1" & f.Component == "Component1")
+  .Or(f => f.Project == "Project2" & f.Component == "Component2")
+  .Or(f => f.Project == "Project3" & f.Component == "Component3")
+  .OrderBy(f => f.Project)
+  .ThenByDescending(f => f.Component)
+  .ToString();
 ```
