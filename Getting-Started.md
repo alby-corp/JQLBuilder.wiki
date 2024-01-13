@@ -73,7 +73,7 @@ The previous code generate the following JQL query:
 project = "Project1" AND component = "Component1" OR (project = "Project2" AND component = "Component2") OR project = "Project3" AND component = "Component3" ORDER BY project, component desc
 ```
 
-# Add to DI system
+# Registering with ```IServiceCollection```
 JqlBuilder can be easily integrated with the .NET dependency injection system. To do this, add the following code to your IoC:
 
 ```cs
