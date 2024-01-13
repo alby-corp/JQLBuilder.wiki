@@ -14,14 +14,15 @@ Either commands, from Package Manager Console or .NET Core CLI, will download an
 
 # Fluent API Design
 
-The library employs a chain of objects to execute operations consistently. This chain is composed of specific extension methods on particular types. 
+The library adopts a fluent API design, enabling the sequential linking of methods for constructing intricate queries. This sequential process involves a chain of objects governed by specific extension methods tailored to particular types.
 
-Three distinct states exist within the chain: 
-1. the initial state, where all other actions can be chained; 
-2. the filter state; 
-3. the order-by state.
+The chain encompasses three specific states:
 
-In the initial state, you can add a filter step and an ordering state, or simply an ordering state, but you cannot sequence operations in any different order.
+1. Initial State: At this stage, all other actions can be linked together. You have the flexibility to add a filter step, an ordering state, or both, but the sequence of operations cannot be altered.
+2. Filter State: Once in this state, you can further refine the query by adding additional filtering criteria.
+3. Order-by State: In this state, you can specify the desired order for the query results.
+
+In summary, during the initial state, you have the option to incorporate a filter step and/or an ordering state, but the order of operations must adhere to this specific sequence.
 
 | Step | Object | Interface |
 |-----------|-----------|-----------|
