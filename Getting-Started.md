@@ -33,24 +33,26 @@ In summary, during the initial state, you have the option to incorporate a filte
 
 ## Initial State
 
-The initial state is established through the static entry point ```JQLBuilder.Query```, resulting in an ```IJqlQuery``` object. Following this, you can apply a filter using the ```Where``` extension methods or initiate an ordering step using the ```OrderBy``` extension method for ascending order or the ```OrderByDescending``` extension method for descending order.
+The process begins with setting the initial state using the static entry point ```JQLBuilder.Query```, which yields an ```IJqlQuery``` object. Subsequently, you have the option to introduce a filter using the ```Where``` extension methods or to commence an ordering step using either the ```OrderBy``` extension method for ascending order or the ```OrderByDescending``` extension method for descending order.
 
-The ```Where``` operation returns a ```JqlFilter``` object, while ```OrderBy``` and ```OrderByDescending``` return a ```JqlOrder``` object.
+The result of the ```Where``` operation is a ```JqlFilter``` object, whereas both ```OrderBy``` and ```OrderByDescending``` operations yield a ```JqlOrder``` object.
 
 ## Filtering State
 
-Within the ```Where``` extension method, you can construct your JQL query using extension methods and operators. In scenarios involving complex queries where managing query priorities requires the use of brackets, you can employ the ```And``` and ```Or``` extension methods by chaining them after the ```Where```. The ```And``` and ```Or``` methods can be chained multiple times.
+Within the ```Where``` extension method, you have the flexibility to construct your JQL query using a combination of extension methods and operators. In situations involving complex queries where the management of query priorities necessitates the use of brackets, you can utilize the ```And``` and ```Or``` extension methods by chaining them after the ```Where```. Importantly, the ```And``` and ```Or``` methods can be chained multiple times.
 
-The ```Where```, ```And``` and ```Or``` extension methods can be succeeded by ```OrderBy``` or ```OrderByDescending``` methods.
+Following the ```Where``` extension method, the sequence can be extended with either ```OrderBy``` or ```OrderByDescending``` methods.
 
-In summary, the filter state is initiated by the ```Where``` extension method, continued by ```And``` or ```Or```, and concluded with either ```OrderBy``` or ```OrderByDescending```.
+In summary, the filter state commences with the ```Where``` extension method, proceeds with ```And``` or ```Or``` as needed, and concludes with either ```OrderBy``` or ```OrderByDescending```.
 
 ## Ordering State
 
-The ordering state can be initialized using the ```OrderBy``` or ```OrderByDescending``` extension methods directly from the ```JqlBuilder.Query``` object or from one of the filter methods such as ```Where```, ```And```, and ```Or```. It can then be further refined or continued by applying the ```ThenBy``` or ```ThenByDescending``` extension methods.
+The ordering state can be initiated either directly from the ```JqlBuilder.Query``` object using the ```OrderBy``` or ```OrderByDescending``` extension methods, or from one of the filter methods like ```Where```, ```And```, and ```Or```. 
+
+Subsequently, this ordering state can be refined or extended by employing the ```ThenBy``` or ```ThenByDescending``` extension methods.
 
 ## Rendering State
-To render a JQL query, call the ```.ToString()``` method on any of the previous methods.
+To render a JQL query, invoke the ```.ToString()``` method on any of the previous methods.
 
 # Usage
 The following sample demonstrates a complex usage of the library.
